@@ -1,10 +1,75 @@
 [
   {
+    "name": "Ability Timeline (Bossmods)",
+    "slug": "RaidAbilityTimeline",
+    "installs": 64253,
+    "stars": 2757,
+    "views": 901289,
+    "hasThumbnail": true,
+    "latestVersion": "1.0.81",
+    "versionsTotal": 82,
+    "commentCount": 955,
+    "dateModified": "2026-11-13T07:07:03.725Z",
+    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\"> This Aura has been turned in an addon allowing for more customzation and features and working across all game versions. You can get it here: <a href='https://www.curseforge.com/wow/addons/better-timeline' target='_blank'>https://www.curseforge.com/wow/addons/better-timeline</a> </span></span></span>\n\nOriginal description down below:\n\nThis WA is a replacement of the DBM and BigWigs default timer bars, with lots of customization options.\nYou will still need either DBM or BigWigs installed for it to work. This WA simply hijacks DBM/BW timers and makes its own timers. \nSupports highlighting specific Alerts via replacing the text or adding TextColor/Glow while also giving you the ability to add \"ticks\" on the bar to more clearly put an emphasis on the abilitys that are about to happen within 5/10 seconds\n\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\">THERE IS NO USE IN ME ANSWERING \"OH IT'S NOT WORKING\" MESSAGES SO I WILL ONLY RESPOND TO THEM IF A BUGSACK MESSAGE IS INCLUDED!!!\n\nFAQ & Known Issues: read below before posting a question </span></span></span>\n\nQ: My BW bars sometimes keep showing eventhough i have \"hide bw bars\" enabled?\nA: Make sure the bar style in bw options is set to default. Also make sure you have not changed the limit settings for bars. BigWigs -&gt; Bars -&gt; Bars tab -&gt; Visible bar limit (default is 100).\n\nQ: My DBM bars keep showing eventhough i have \"hide dbm bars\" enabled?\nA: Using Addonskins together with that option will never work. Also make sure to /reload after updating the aura.\n\nQ: The timeline used to show Trash mob abilities. Why doesn't it do that anymore?\nA: It was a bug in dbm that they showed at all and that got fixed. If you realy want that make your case <a target=\"_blank\" rel=\"noopener\" href=\"https://github.com/WeakAuras/WeakAuras2/issues/5484\">here </a>\n\nQ: I don't have cooldowntext on my icon like in the gif how do i fix?\nA: You either go to the aura called \"raid ability icon\" there go to the display tab and check the box infront of the text that says %p or you use external addons like OmniCC or Elvui's Cooldown text\n\nQ: Does this work in dungeons?\nA: Yes. If your DBM or BW currently works in dungeons, then this WA will too.\n\nQ: How to change the size of the icons\nA: Display tab -&gt; Icon size. \n\nQ: How to move text to the right side\nA: go to display tab press the coghweel on text 1 and change this setting <a href='https://imgur.com/a/pI8FtIy' target='_blank'>https://imgur.com/a/pI8FtIy</a> . Repeat this for both the icon waiting group and the \"Raid Ability Timeline Icon &lt;10\".\n\nQ: Is there a way to make it horizontal instead of vertical?\nA: The problem with lining up icons horizontally is that there wouldn't be enough room for the spell name text above/below each icon, since the text orientation is always horizontal as well. There is a community version of this that you can find if you look for it but no support will be given to people using that fork.\n\nQ: How do i get the Icons to look like in the Preview?\nA: If you dislike the default look of icons there are various ways to get icons \"skinned\". Below are some options\n<ol>\n<li>Masque and skins like ElvUIesque or Flat Squares - <a target=\"_blank\" rel=\"noopener\" href=\"https://www.curseforge.com/wow/addons/masque\">Curseforge</a> </li>\n<li>Clean Icons: Thin - <a target=\"_blank\" rel=\"noopener\" href=\"https://www.wowinterface.com/downloads/fileinfo.php?id=24559#info\">WoWInterface</a> (This replaces art files and will apply to everything that uses the icon)</li>\n<li>Clean Icons: Mechagnome Edition -- (AI neural network image upscaling), bigger file sizes, but better image quality: <a target=\"_blank\" rel=\"noopener\" href=\"https://www.wowinterface.com/downloads/info25064-CleanIcons-MechagnomeEdition.html\">WoWInterface</a> </li>\n<li>Simply use the Zoom setting in the WA Display tab (around 30% usually removes the ugly border)</li>\n</ol>\nQ: HALP! My DBM bars are gone forever after uninstalling this WA.\nA: Paste the following macro into your chat /run DBT:ResetSkin() if that doesn't do the trick (which it should) go into WTF\\Account\\&lt;Account #&gt;\\SavedVariables\\ and delete DBM-StatusBarTimers.lua\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
+    "categories": [
+      "mech"
+    ],
+    "changelog": "The aura has been long and strong at work for several Years. Not it has done it's epic quest and is riding into the sunset. It will now give the sherrif star to it's apprentice the Better Timeline Addon.",
+    "url": "https://wago.io/RaidAbilityTimeline",
+    "screens": [
+      {
+        "path": "6889028c00188d0ab11e0d59.png"
+      },
+      {
+        "path": "5fed19d5f8b67b46541f7c83.gif"
+      },
+      {
+        "path": "5fed19f72bf01d0f45df3cee.gif"
+      },
+      {
+        "path": "600983f514091e321ea04b59.jpg"
+      },
+      {
+        "path": "60b8f033a3496503cf2042fa.gif"
+      },
+      {
+        "path": "6287c5d4b67a1b4ae5746e6f.gif"
+      }
+    ]
+  },
+  {
+    "name": "Mythic+ Interrupt Tracker",
+    "slug": "MInterruptTracker",
+    "installs": 44608,
+    "stars": 1006,
+    "views": 357935,
+    "hasThumbnail": true,
+    "latestVersion": "1.0.96",
+    "versionsTotal": 97,
+    "commentCount": 447,
+    "dateModified": "2025-09-29T10:39:06.891Z",
+    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\nAn Interrupt Tracker does what an Interrupt Tracker does. Also shows if people are dead/out of Range.\n\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\">\nThis Aura relies on a Library that is shipped with WeakAuras Dbm and BW. If a party member doesn't have any of those addons installed their kick won't show up in the list.\n\n\nFAQ & Known Issues: read below before posting a question </span></span></span>\n\nQ: Can you add spell X?\nA: This aura was made to track interupts. If any interupt or silence is missing please do ping me about it. This Aura was NOT made to track stuns and other types of cc like blind/disorient that can be used to interrupt some mobs. If cc's would get added you would have a list of like 30 spells per key and thats not very helpful there are other auras to keep track of aoe control. See it like this: If you can interrupt a casting boss it will be considered. If you can't interrupt a boss with the spell it's not being added.\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nBased on the works of <a href='/InterruptTracker' class='vr'>Nnoggie</a>\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
+    "categories": [
+      "mech",
+      "mech2"
+    ],
+    "changelog": "Protection Paladins were sad that their divine toll wasn't invited to the interrupt party. A proper invitation was sent out by carrier pigeon, and they are now properly present when talented.",
+    "url": "https://wago.io/MInterruptTracker",
+    "screens": [
+      {
+        "path": "6889087c86fb3112ebd77266.png"
+      },
+      {
+        "path": "5f981da190510c3920815958.jpg"
+      }
+    ]
+  },
+  {
     "name": "[RLP] WInd Direction",
     "slug": "WindsOfChange",
     "installs": 60,
     "stars": 4,
-    "views": 1188,
+    "views": 1192,
     "hasThumbnail": true,
     "latestVersion": "1.0.3",
     "versionsTotal": 4,
@@ -32,7 +97,7 @@
     "slug": "AutoMark",
     "installs": 12,
     "stars": 15,
-    "views": 1063,
+    "views": 1069,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -51,7 +116,7 @@
     "slug": "Paladin",
     "installs": 13,
     "stars": 2,
-    "views": 4437,
+    "views": 4449,
     "hasThumbnail": true,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -78,7 +143,7 @@
     "slug": "BlindFrost",
     "installs": 0,
     "stars": 0,
-    "views": 99,
+    "views": 101,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -95,7 +160,7 @@
     "slug": "ClassAuras",
     "installs": 0,
     "stars": 0,
-    "views": 171,
+    "views": 174,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -112,7 +177,7 @@
     "slug": "AugEvoker",
     "installs": 0,
     "stars": 0,
-    "views": 274,
+    "views": 284,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -129,7 +194,7 @@
     "slug": "CCTracker",
     "installs": 3016,
     "stars": 94,
-    "views": 12990,
+    "views": 13005,
     "hasThumbnail": true,
     "latestVersion": "1.0.9",
     "versionsTotal": 10,
@@ -160,7 +225,7 @@
     "slug": "Legion-Dungeons",
     "installs": 18837,
     "stars": 120,
-    "views": 78750,
+    "views": 78766,
     "hasThumbnail": true,
     "latestVersion": "1.1.38",
     "versionsTotal": 61,
@@ -195,7 +260,7 @@
     "slug": "WOD-Dungeons",
     "installs": 10840,
     "stars": 66,
-    "views": 48807,
+    "views": 48815,
     "hasThumbnail": true,
     "latestVersion": "1.0.22",
     "versionsTotal": 23,
@@ -227,7 +292,7 @@
     "slug": "PI-Helper",
     "installs": 19,
     "stars": 20,
-    "views": 5392,
+    "views": 5408,
     "hasThumbnail": true,
     "latestVersion": "1.0.60",
     "versionsTotal": 45,
@@ -256,76 +321,11 @@
     ]
   },
   {
-    "name": "Mythic+ Interrupt Tracker",
-    "slug": "MInterruptTracker",
-    "installs": 44607,
-    "stars": 1006,
-    "views": 357898,
-    "hasThumbnail": true,
-    "latestVersion": "1.0.96",
-    "versionsTotal": 97,
-    "commentCount": 447,
-    "dateModified": "2025-09-29T10:39:06.891Z",
-    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\nAn Interrupt Tracker does what an Interrupt Tracker does. Also shows if people are dead/out of Range.\n\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\">\nThis Aura relies on a Library that is shipped with WeakAuras Dbm and BW. If a party member doesn't have any of those addons installed their kick won't show up in the list.\n\n\nFAQ & Known Issues: read below before posting a question </span></span></span>\n\nQ: Can you add spell X?\nA: This aura was made to track interupts. If any interupt or silence is missing please do ping me about it. This Aura was NOT made to track stuns and other types of cc like blind/disorient that can be used to interrupt some mobs. If cc's would get added you would have a list of like 30 spells per key and thats not very helpful there are other auras to keep track of aoe control. See it like this: If you can interrupt a casting boss it will be considered. If you can't interrupt a boss with the spell it's not being added.\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nBased on the works of <a href='/InterruptTracker' class='vr'>Nnoggie</a>\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
-    "categories": [
-      "mech",
-      "mech2"
-    ],
-    "changelog": "Protection Paladins were sad that their divine toll wasn't invited to the interrupt party. A proper invitation was sent out by carrier pigeon, and they are now properly present when talented.",
-    "url": "https://wago.io/MInterruptTracker",
-    "screens": [
-      {
-        "path": "6889087c86fb3112ebd77266.png"
-      },
-      {
-        "path": "5f981da190510c3920815958.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ability Timeline (Bossmods)",
-    "slug": "RaidAbilityTimeline",
-    "installs": 64253,
-    "stars": 2757,
-    "views": 901113,
-    "hasThumbnail": true,
-    "latestVersion": "1.0.81",
-    "versionsTotal": 82,
-    "commentCount": 955,
-    "dateModified": "2026-11-13T07:07:03.725Z",
-    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\"> This Aura has been turned in an addon allowing for more customzation and features and working across all game versions. You can get it here: <a href='https://www.curseforge.com/wow/addons/better-timeline' target='_blank'>https://www.curseforge.com/wow/addons/better-timeline</a> </span></span></span>\n\nOriginal description down below:\n\nThis WA is a replacement of the DBM and BigWigs default timer bars, with lots of customization options.\nYou will still need either DBM or BigWigs installed for it to work. This WA simply hijacks DBM/BW timers and makes its own timers. \nSupports highlighting specific Alerts via replacing the text or adding TextColor/Glow while also giving you the ability to add \"ticks\" on the bar to more clearly put an emphasis on the abilitys that are about to happen within 5/10 seconds\n\n\n<span class=\"xbbcode-b\"><span style=\"color:#ff0000\"><span class=\"xbbcode-size-36\">THERE IS NO USE IN ME ANSWERING \"OH IT'S NOT WORKING\" MESSAGES SO I WILL ONLY RESPOND TO THEM IF A BUGSACK MESSAGE IS INCLUDED!!!\n\nFAQ & Known Issues: read below before posting a question </span></span></span>\n\nQ: My BW bars sometimes keep showing eventhough i have \"hide bw bars\" enabled?\nA: Make sure the bar style in bw options is set to default. Also make sure you have not changed the limit settings for bars. BigWigs -&gt; Bars -&gt; Bars tab -&gt; Visible bar limit (default is 100).\n\nQ: My DBM bars keep showing eventhough i have \"hide dbm bars\" enabled?\nA: Using Addonskins together with that option will never work. Also make sure to /reload after updating the aura.\n\nQ: The timeline used to show Trash mob abilities. Why doesn't it do that anymore?\nA: It was a bug in dbm that they showed at all and that got fixed. If you realy want that make your case <a target=\"_blank\" rel=\"noopener\" href=\"https://github.com/WeakAuras/WeakAuras2/issues/5484\">here </a>\n\nQ: I don't have cooldowntext on my icon like in the gif how do i fix?\nA: You either go to the aura called \"raid ability icon\" there go to the display tab and check the box infront of the text that says %p or you use external addons like OmniCC or Elvui's Cooldown text\n\nQ: Does this work in dungeons?\nA: Yes. If your DBM or BW currently works in dungeons, then this WA will too.\n\nQ: How to change the size of the icons\nA: Display tab -&gt; Icon size. \n\nQ: How to move text to the right side\nA: go to display tab press the coghweel on text 1 and change this setting <a href='https://imgur.com/a/pI8FtIy' target='_blank'>https://imgur.com/a/pI8FtIy</a> . Repeat this for both the icon waiting group and the \"Raid Ability Timeline Icon &lt;10\".\n\nQ: Is there a way to make it horizontal instead of vertical?\nA: The problem with lining up icons horizontally is that there wouldn't be enough room for the spell name text above/below each icon, since the text orientation is always horizontal as well. There is a community version of this that you can find if you look for it but no support will be given to people using that fork.\n\nQ: How do i get the Icons to look like in the Preview?\nA: If you dislike the default look of icons there are various ways to get icons \"skinned\". Below are some options\n<ol>\n<li>Masque and skins like ElvUIesque or Flat Squares - <a target=\"_blank\" rel=\"noopener\" href=\"https://www.curseforge.com/wow/addons/masque\">Curseforge</a> </li>\n<li>Clean Icons: Thin - <a target=\"_blank\" rel=\"noopener\" href=\"https://www.wowinterface.com/downloads/fileinfo.php?id=24559#info\">WoWInterface</a> (This replaces art files and will apply to everything that uses the icon)</li>\n<li>Clean Icons: Mechagnome Edition -- (AI neural network image upscaling), bigger file sizes, but better image quality: <a target=\"_blank\" rel=\"noopener\" href=\"https://www.wowinterface.com/downloads/info25064-CleanIcons-MechagnomeEdition.html\">WoWInterface</a> </li>\n<li>Simply use the Zoom setting in the WA Display tab (around 30% usually removes the ugly border)</li>\n</ol>\nQ: HALP! My DBM bars are gone forever after uninstalling this WA.\nA: Paste the following macro into your chat /run DBT:ResetSkin() if that doesn't do the trick (which it should) go into WTF\\Account\\&lt;Account #&gt;\\SavedVariables\\ and delete DBM-StatusBarTimers.lua\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
-    "categories": [
-      "mech"
-    ],
-    "changelog": "The aura has been long and strong at work for several Years. Not it has done it's epic quest and is riding into the sunset. It will now give the sherrif star to it's apprentice the Better Timeline Addon.",
-    "url": "https://wago.io/RaidAbilityTimeline",
-    "screens": [
-      {
-        "path": "6889028c00188d0ab11e0d59.png"
-      },
-      {
-        "path": "5fed19d5f8b67b46541f7c83.gif"
-      },
-      {
-        "path": "5fed19f72bf01d0f45df3cee.gif"
-      },
-      {
-        "path": "600983f514091e321ea04b59.jpg"
-      },
-      {
-        "path": "60b8f033a3496503cf2042fa.gif"
-      },
-      {
-        "path": "6287c5d4b67a1b4ae5746e6f.gif"
-      }
-    ]
-  },
-  {
     "name": "Shrouded",
     "slug": "Shrouded",
     "installs": 257,
     "stars": 4,
-    "views": 2088,
+    "views": 2092,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -345,7 +345,7 @@
     "slug": "Awakened",
     "installs": 524,
     "stars": 17,
-    "views": 6265,
+    "views": 6272,
     "hasThumbnail": true,
     "latestVersion": "1.1.7",
     "versionsTotal": 22,
@@ -384,7 +384,7 @@
     "slug": "AffixHelper",
     "installs": 3384,
     "stars": 129,
-    "views": 38057,
+    "views": 38069,
     "hasThumbnail": true,
     "latestVersion": "1.0.34",
     "versionsTotal": 35,
@@ -416,7 +416,7 @@
     "slug": "PrototypeHpDifference",
     "installs": 128,
     "stars": 3,
-    "views": 972,
+    "views": 975,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -443,7 +443,7 @@
     "slug": "HideNonCasting",
     "installs": 15,
     "stars": 12,
-    "views": 1217,
+    "views": 1224,
     "hasThumbnail": false,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -463,7 +463,7 @@
     "slug": "HealerManaBar",
     "installs": 29,
     "stars": 2,
-    "views": 1588,
+    "views": 1593,
     "hasThumbnail": false,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -485,7 +485,7 @@
     "slug": "BfaHots",
     "installs": 10,
     "stars": 2,
-    "views": 805,
+    "views": 812,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -507,7 +507,7 @@
     "slug": "AstralPower",
     "installs": 0,
     "stars": 1,
-    "views": 400,
+    "views": 403,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -524,7 +524,7 @@
     "slug": "Current-Dungeons",
     "installs": 209,
     "stars": 41,
-    "views": 13192,
+    "views": 13209,
     "hasThumbnail": true,
     "latestVersion": "1.0.7",
     "versionsTotal": 8,
@@ -559,7 +559,7 @@
     "slug": "MageTower",
     "installs": 140,
     "stars": 3,
-    "views": 1307,
+    "views": 1312,
     "hasThumbnail": true,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -593,7 +593,7 @@
     "slug": "CheckSoulbind",
     "installs": 66,
     "stars": 3,
-    "views": 594,
+    "views": 597,
     "hasThumbnail": false,
     "latestVersion": "1.0.3",
     "versionsTotal": 4,
@@ -610,7 +610,7 @@
     "slug": "SL-Dungeons",
     "installs": 81834,
     "stars": 1866,
-    "views": 530638,
+    "views": 530673,
     "hasThumbnail": true,
     "latestVersion": "1.1.30",
     "versionsTotal": 161,
@@ -640,7 +640,7 @@
     "slug": "Tormented",
     "installs": 74,
     "stars": 3,
-    "views": 1916,
+    "views": 1921,
     "hasThumbnail": true,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -664,7 +664,7 @@
     "slug": "MOP-Dungeons",
     "installs": 2055,
     "stars": 27,
-    "views": 8933,
+    "views": 8942,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -695,7 +695,7 @@
     "slug": "RunicBrandHelper",
     "installs": 12526,
     "stars": 110,
-    "views": 32687,
+    "views": 32688,
     "hasThumbnail": true,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -723,7 +723,7 @@
     "slug": "COSInteractables",
     "installs": 496,
     "stars": 13,
-    "views": 4097,
+    "views": 4098,
     "hasThumbnail": true,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -748,7 +748,7 @@
     "slug": "Prideful",
     "installs": 6122,
     "stars": 56,
-    "views": 11882,
+    "views": 11886,
     "hasThumbnail": true,
     "latestVersion": "1.0.7",
     "versionsTotal": 8,
@@ -775,7 +775,7 @@
     "slug": "Spiteful",
     "installs": 2793,
     "stars": 18,
-    "views": 7899,
+    "views": 7900,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -799,7 +799,7 @@
     "slug": "DF-Dungeons",
     "installs": 8702,
     "stars": 163,
-    "views": 84216,
+    "views": 84229,
     "hasThumbnail": true,
     "latestVersion": "1.0.24",
     "versionsTotal": 25,
@@ -854,7 +854,7 @@
     "slug": "BFA-Dungeons",
     "installs": 10166,
     "stars": 72,
-    "views": 50953,
+    "views": 50967,
     "hasThumbnail": true,
     "latestVersion": "1.0.21",
     "versionsTotal": 22,
@@ -885,7 +885,7 @@
     "slug": "Anniversary",
     "installs": 198,
     "stars": 25,
-    "views": 11919,
+    "views": 11924,
     "hasThumbnail": true,
     "latestVersion": "1.0.4",
     "versionsTotal": 5,
@@ -915,7 +915,7 @@
     "slug": "AntiElitism",
     "installs": 189,
     "stars": 26,
-    "views": 9736,
+    "views": 9737,
     "hasThumbnail": true,
     "latestVersion": "1.0.11",
     "versionsTotal": 12,
@@ -939,7 +939,7 @@
     "slug": "BgHelper",
     "installs": 104,
     "stars": 7,
-    "views": 1474,
+    "views": 1475,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -959,7 +959,7 @@
     "slug": "GrimBatolFlight",
     "installs": 807,
     "stars": 67,
-    "views": 12926,
+    "views": 12932,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -1006,7 +1006,7 @@
     "slug": "SpyFinder",
     "installs": 434,
     "stars": 37,
-    "views": 9174,
+    "views": 9175,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -1030,7 +1030,7 @@
     "slug": "Cataclysm-Dungeons",
     "installs": 336,
     "stars": 10,
-    "views": 8269,
+    "views": 8277,
     "hasThumbnail": true,
     "latestVersion": "1.0.6",
     "versionsTotal": 7,
@@ -1060,7 +1060,7 @@
     "slug": "TWW-Dungeons",
     "installs": 167,
     "stars": 23,
-    "views": 21213,
+    "views": 21224,
     "hasThumbnail": true,
     "latestVersion": "1.0.5",
     "versionsTotal": 6,
@@ -1094,7 +1094,7 @@
     "slug": "MemberDied",
     "installs": 209,
     "stars": 11,
-    "views": 3416,
+    "views": 3418,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -1121,7 +1121,7 @@
     "slug": "CharacterStats",
     "installs": 63,
     "stars": 24,
-    "views": 3323,
+    "views": 3326,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -1147,7 +1147,7 @@
     "slug": "Warlock",
     "installs": 104,
     "stars": 4,
-    "views": 2633,
+    "views": 2644,
     "hasThumbnail": true,
     "latestVersion": "1.0.8",
     "versionsTotal": 9,
@@ -1176,7 +1176,7 @@
     "slug": "DemonHunter",
     "installs": 53,
     "stars": 3,
-    "views": 2532,
+    "views": 2536,
     "hasThumbnail": true,
     "latestVersion": "1.0.6",
     "versionsTotal": 7,
@@ -1206,7 +1206,7 @@
     "slug": "BalanceDruid",
     "installs": 32,
     "stars": 3,
-    "views": 1586,
+    "views": 1597,
     "hasThumbnail": true,
     "latestVersion": "1.0.8",
     "versionsTotal": 9,
@@ -1236,7 +1236,7 @@
     "slug": "ShadowPriest",
     "installs": 12,
     "stars": 2,
-    "views": 1037,
+    "views": 1042,
     "hasThumbnail": true,
     "latestVersion": "1.0.3",
     "versionsTotal": 4,
@@ -1263,7 +1263,7 @@
     "slug": "Dispelled",
     "installs": 7,
     "stars": 4,
-    "views": 607,
+    "views": 610,
     "hasThumbnail": true,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -1289,7 +1289,7 @@
     "slug": "DeathKnight",
     "installs": 8,
     "stars": 2,
-    "views": 1059,
+    "views": 1068,
     "hasThumbnail": true,
     "latestVersion": "1.0.3",
     "versionsTotal": 4,
@@ -1316,7 +1316,7 @@
     "slug": "ElementalShaman",
     "installs": 4,
     "stars": 0,
-    "views": 572,
+    "views": 579,
     "hasThumbnail": true,
     "latestVersion": "1.0.5",
     "versionsTotal": 6,
@@ -1359,7 +1359,7 @@
     "slug": "AspectOfHarmony",
     "installs": 1,
     "stars": 1,
-    "views": 269,
+    "views": 270,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -1433,7 +1433,7 @@
     "slug": "battlerez",
     "installs": 0,
     "stars": 0,
-    "views": 258,
+    "views": 259,
     "hasThumbnail": false,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -1450,7 +1450,7 @@
     "slug": "CustomNames",
     "installs": 32,
     "stars": 2,
-    "views": 885,
+    "views": 886,
     "hasThumbnail": false,
     "latestVersion": "1.0.4",
     "versionsTotal": 5,
@@ -1470,7 +1470,7 @@
     "slug": "ColoredMobs",
     "installs": 7,
     "stars": 13,
-    "views": 4110,
+    "views": 4117,
     "hasThumbnail": true,
     "latestVersion": "1.0.2",
     "versionsTotal": 3,
@@ -1490,35 +1490,11 @@
     ]
   },
   {
-    "name": "JodsUi - Plater",
-    "slug": "JodsUi_Plater",
-    "installs": 11,
-    "stars": 2,
-    "views": 682,
-    "hasThumbnail": true,
-    "latestVersion": "1.0.3",
-    "versionsTotal": 4,
-    "commentCount": 2,
-    "dateModified": "2024-07-13T08:53:12.754Z",
-    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\nMy Plater Profile\n\n\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
-    "categories": [
-      "plater0",
-      "plater1"
-    ],
-    "changelog": "update for tww",
-    "url": "https://wago.io/JodsUi_Plater",
-    "screens": [
-      {
-        "path": "6371458e06bfe2f1560a1b2a.jpg"
-      }
-    ]
-  },
-  {
     "name": "Void-Elf Mages's house (lvl 9 alliance)",
     "slug": "housing",
     "installs": 0,
     "stars": 2,
-    "views": 1025,
+    "views": 1044,
     "hasThumbnail": true,
     "latestVersion": "1.0.0",
     "versionsTotal": 1,
@@ -1547,11 +1523,35 @@
     ]
   },
   {
+    "name": "JodsUi - Plater",
+    "slug": "JodsUi_Plater",
+    "installs": 11,
+    "stars": 2,
+    "views": 686,
+    "hasThumbnail": true,
+    "latestVersion": "1.0.3",
+    "versionsTotal": 4,
+    "commentCount": 2,
+    "dateModified": "2024-07-13T08:53:12.754Z",
+    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\nMy Plater Profile\n\n\n\nEvery feedback/help is greatly appreciated feel free to contact me by joining my <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\">Discord</a>.\n\nIf you like my work and want to support me you can <a target=\"_blank\" rel=\"noopener\" href=\"https://www.paypal.com/donate/?hosted_button_id=PSQ4D3HXNZKMG\">donate</a></div>",
+    "categories": [
+      "plater0",
+      "plater1"
+    ],
+    "changelog": "update for tww",
+    "url": "https://wago.io/JodsUi_Plater",
+    "screens": [
+      {
+        "path": "6371458e06bfe2f1560a1b2a.jpg"
+      }
+    ]
+  },
+  {
     "name": "Dungeons",
     "slug": "Dungeons",
     "installs": 0,
     "stars": 1,
-    "views": 1193,
+    "views": 1195,
     "hasThumbnail": true,
     "latestVersion": "1.0.0",
     "versionsTotal": 0,
@@ -1573,11 +1573,28 @@
     ]
   },
   {
+    "name": "Classes",
+    "slug": "Classes",
+    "installs": 0,
+    "stars": 0,
+    "views": 169,
+    "hasThumbnail": false,
+    "latestVersion": "1.0.0",
+    "versionsTotal": 0,
+    "commentCount": 0,
+    "dateModified": "2024-01-05T17:57:00.641Z",
+    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\n\nAll my Class Auras</div>",
+    "categories": [],
+    "changelog": "",
+    "url": "https://wago.io/Classes",
+    "screens": []
+  },
+  {
     "name": "Theater of Pain - Default",
     "slug": "TheaterOfPain",
     "installs": 0,
     "stars": 0,
-    "views": 46,
+    "views": 47,
     "hasThumbnail": false,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -1597,7 +1614,7 @@
     "slug": "JodsUi_ElvUI",
     "installs": 0,
     "stars": 0,
-    "views": 310,
+    "views": 311,
     "hasThumbnail": false,
     "latestVersion": "1.0.1",
     "versionsTotal": 2,
@@ -1607,23 +1624,6 @@
     "categories": [],
     "changelog": "update for TWW",
     "url": "https://wago.io/JodsUi_ElvUI",
-    "screens": []
-  },
-  {
-    "name": "Classes",
-    "slug": "Classes",
-    "installs": 0,
-    "stars": 0,
-    "views": 168,
-    "hasThumbnail": false,
-    "latestVersion": "1.0.0",
-    "versionsTotal": 0,
-    "commentCount": 0,
-    "dateModified": "2024-01-05T17:57:00.641Z",
-    "description": "<div style=\"white-space:pre-wrap;\"><a target=\"_blank\" rel=\"noopener\" href=\"https://patreon.com/Jodsderechte\"><img src=\"https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DJodsderechte%26type%3Dpatrons&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://discord.gg/v3gYmYamGJ\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" /></a> <a target=\"_blank\" rel=\"noopener\" href=\"https://www.twitch.tv/Jodsderechte\"><img src=\"https://custom-icon-badges.demolab.com/badge/-Catch%20me%20Live-lightgrey?style=for-the-badge&logo=Twitch&color=22283D\" /></a>\n\n\nAll my Class Auras</div>",
-    "categories": [],
-    "changelog": "",
-    "url": "https://wago.io/Classes",
     "screens": []
   }
 ]

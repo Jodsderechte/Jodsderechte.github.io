@@ -2,12 +2,12 @@
   {
     "id": 931047,
     "name": "AutoDoors",
-    "downloadCount": 2505756,
+    "downloadCount": 2507901,
     "summary": "Adds the beloved automatic doors that we all got used to in AsE when using S+",
     "latestVersion": "autodoors-windows-68.zip",
     "dateModified": "2026-11-03T09:42:02.16Z",
     "installs": 0,
-    "stars": 6587,
+    "stars": 6588,
     "game": 83374,
     "categories": [
       "structures"
@@ -24,7 +24,7 @@
   {
     "id": 928506,
     "name": "Cheat Death (Homing Pigeon reloaded)",
-    "downloadCount": 84189,
+    "downloadCount": 84273,
     "summary": "This mod can save your precious Dinos from certain Death",
     "latestVersion": "cheat-death-homing-pigeon-reloaded-windows-28.zip",
     "dateModified": "2026-11-05T22:18:26.28Z",
@@ -51,17 +51,17 @@
   {
     "id": 867373,
     "name": "CustomNames",
-    "downloadCount": 5655,
+    "downloadCount": 5847,
     "summary": "A simple lib adding the option for Name Variations to addons",
-    "latestVersion": "v1.2.3a",
-    "dateModified": "2026-11-13T20:24:22.09Z",
-    "installs": 88,
+    "latestVersion": "v1.2.4",
+    "dateModified": "2026-12-02T10:57:24.63Z",
+    "installs": 149,
     "stars": 2,
     "game": 1,
     "categories": [
       "libraries"
     ],
-    "changelog": "<h1>CustomNames</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames/tree/v1.2.3a\" rel=\"nofollow\">v1.2.3a</a> (2026-11-13)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames/compare/v1.2.3...v1.2.3a\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>make sure dbs exist before loading it</li>\n</ul>\n",
+    "changelog": "<h1>CustomNames</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames/tree/v1.2.4\" rel=\"nofollow\">v1.2.4</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames/compare/v1.2.3a...v1.2.4\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [
       {
         "path": "2059846.PNG"
@@ -76,17 +76,17 @@
   {
     "id": 1116103,
     "name": "CustomNames_Guild",
-    "downloadCount": 719,
+    "downloadCount": 771,
     "summary": "Adds Guild support for Customnames",
-    "latestVersion": "v1.1.0",
-    "dateModified": "2026-10-25T10:20:48.203Z",
-    "installs": 68,
+    "latestVersion": "v1.1.1",
+    "dateModified": "2026-12-02T10:58:33.043Z",
+    "installs": 37,
     "stars": 0,
     "game": 1,
     "categories": [
       "guild"
     ],
-    "changelog": "<h1>CustomNames_Guild</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_Guild/tree/v1.1.0\" rel=\"nofollow\">v1.1.0</a> (2026-10-25)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_Guild/compare/v1.0.9...v1.1.0\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_Guild/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>add guild and bnet community support</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add support for non retail flavors</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
+    "changelog": "<h1>CustomNames_Guild</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_Guild/tree/v1.1.1\" rel=\"nofollow\">v1.1.1</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_Guild/compare/v1.1.0...v1.1.1\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_Guild/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add logo</li>\n</ul>\n",
     "screens": [],
     "url": "https://www.curseforge.com/wow/addons/customnames-guild",
     "description": "<p><a href=\"/linkout?remoteUrl=https%253a%252f%252fdiscord.com%252finvite%252fv3gYmYamGJ\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" alt=\"Discord\"></a> <a href=\"https://www.patreon.com/c/Jodsderechte\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/endpoint.svg?url=https://shieldsio-patreon.vercel.app/api?username=Jodsderechte&type=pledges&style=for-the-badge\" alt=\"Patreon\"></a> <a href=\"/linkout?remoteUrl=https%253a%252f%252fmythistone.com%252f\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://custom-icon-badges.demolab.com/badge/Mythistone-cb3c18?style=for-the-badge&logo=Mythistone&label=M  Meta Analysis&labelColor=#22090e\" alt=\"Mythistone\"></a> <a href=\"https://github.com/Jods-GH/CustomNames_Chat/releases/latest\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/github/v/release/Jods-GH/CustomNames_Chat?display_name=tag&style=for-the-badge\" alt=\"Release\"></a></p>\n<p>Unlock a realm of possibilities as you gain full control over the names of NPCs, players, pets, and more. Whether you're seeking to enhance role-playing scenarios, create thematic storylines, or simply add a touch of personalization to your adventures. This Addon is a SubSet and requires <a href=\"https://legacy.curseforge.com/wow/addons/libcustomnames\" target=\"_blank\" rel=\"nofollow\">CustomNames</a> in order to work. It adds Guild support to Custom Names.&nbsp;<br>\nUsage: Simply install the addon and have CustomNames installed aswell it will work out of the box and replace char names in your chat with the custom names you have set!<br>\nCustomNames gives you the ability of mapping character names to Nicknames of your choosing.<br>\ne.G. SuperSaiyanDK to -&gt; \"Nick\" or Nickspriest-Draenor to -&gt; \"Nick\". Begone are the times you need to remember everyones alt names.</p>"
@@ -94,17 +94,17 @@
   {
     "id": 1073608,
     "name": "CustomNames_Chat",
-    "downloadCount": 1049,
+    "downloadCount": 1084,
     "summary": "Adds Chat support for Customnames",
-    "latestVersion": "v1.0.11",
-    "dateModified": "2026-03-20T14:11:00.437Z",
-    "installs": 140,
+    "latestVersion": "v1.0.12",
+    "dateModified": "2026-12-02T10:59:17.52Z",
+    "installs": 25,
     "stars": 1,
     "game": 1,
     "categories": [
       "chat-communication"
     ],
-    "changelog": "<h1>CustomNames_Chat</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_Chat/tree/v1.0.11\" rel=\"nofollow\">v1.0.11</a> (2026-03-13)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_Chat/compare/v1.0.10...v1.0.11\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_Chat/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>don't error when in chat lockdown</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
+    "changelog": "<h1>CustomNames_Chat</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_Chat/tree/v1.0.12\" rel=\"nofollow\">v1.0.12</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_Chat/compare/v1.0.11...v1.0.12\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_Chat/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version (#16)</li>\n<li>add logo</li>\n<li>chore: Update toc to newest wow interface version (#15)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>chore: Update toc to newest wow interface version (#14)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>add bnet chat replacement</li>\n<li>chore: Update toc to newest wow interface version (#13)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>add support for non retail flavors</li>\n<li>chore: Update toc to newest wow interface version (#12)</li>\n<li>chore: Update toc to newest wow interface version (#11)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>chore: Update toc to newest wow interface version (#10)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>chore: Update toc to newest wow interface version (#9)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>chore: Update toc to newest wow interface version (#8)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [],
     "url": "https://www.curseforge.com/wow/addons/customnames-chat",
     "description": "<p><a href=\"/linkout?remoteUrl=https%253a%252f%252fdiscord.com%252finvite%252fv3gYmYamGJ\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" alt=\"Discord\"></a> <a href=\"https://www.patreon.com/c/Jodsderechte\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/endpoint.svg?url=https://shieldsio-patreon.vercel.app/api?username=Jodsderechte&type=pledges&style=for-the-badge\" alt=\"Patreon\"></a> <a href=\"/linkout?remoteUrl=https%253a%252f%252fmythistone.com%252f\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://custom-icon-badges.demolab.com/badge/Mythistone-cb3c18?style=for-the-badge&logo=Mythistone&label=M  Meta Analysis&labelColor=#22090e\" alt=\"Mythistone\"></a> <a href=\"https://github.com/Jods-GH/CustomNames_Chat/releases/latest\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/github/v/release/Jods-GH/CustomNames_Chat?display_name=tag&style=for-the-badge\" alt=\"Release\"></a></p>\n<p>Unlock a realm of possibilities as you gain full control over the names of NPCs, players, pets, and more. Whether you're seeking to enhance role-playing scenarios, create thematic storylines, or simply add a touch of personalization to your adventures.</p>\n<p>This Addon is a SubSet and requires <a href=\"https://legacy.curseforge.com/wow/addons/libcustomnames\" target=\"_blank\" rel=\"nofollow\">CustomNames</a> in order to work. It adds Chat support to Custom Names.&nbsp;<br>\nUsage:</p>\n<p>Simply install the addon and have CustomNames installed aswell it will work out of the box and replace char names in your chat with the custom names you have set!<br>\n&nbsp; CustomNames gives you the ability of mapping character names to Nicknames of your choosing.<br>\ne.G. SuperSaiyanDK to -&gt; \"Nick\" or Nickspriest-Draenor to -&gt; \"Nick\". Begone are the times you need to remember everyones alt names.</p>"
@@ -112,17 +112,17 @@
   {
     "id": 876916,
     "name": "CustomNames_ElvUI",
-    "downloadCount": 2801,
+    "downloadCount": 2885,
     "summary": "Adds ElvUI Tags for CustomNames.",
-    "latestVersion": "v1.1.10",
-    "dateModified": "2026-01-27T15:50:17.76Z",
-    "installs": 355,
+    "latestVersion": "v1.1.11",
+    "dateModified": "2026-12-02T10:58:17.237Z",
+    "installs": 61,
     "stars": 1,
     "game": 1,
     "categories": [
       "unit-frames"
     ],
-    "changelog": "<h1>CustomNames_ElvUI</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/tree/v1.1.10\" rel=\"nofollow\">v1.1.10</a> (2026-01-27)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/compare/v1.1.9...v1.1.10\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>properly check tags for secret values</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
+    "changelog": "<h1>CustomNames_ElvUI</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/tree/v1.1.11\" rel=\"nofollow\">v1.1.11</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/compare/v1.1.10...v1.1.11\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_ElvUI/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add logo</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add support for non retail flavors</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [],
     "url": "https://www.curseforge.com/wow/addons/customnames-elvui",
     "description": "<p><a href=\"/linkout?remoteUrl=https%253a%252f%252fdiscord.com%252finvite%252fv3gYmYamGJ\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" alt=\"Discord\"></a> <a href=\"https://www.patreon.com/c/Jodsderechte\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/endpoint.svg?url=https://shieldsio-patreon.vercel.app/api?username=Jodsderechte&type=pledges&style=for-the-badge\" alt=\"Patreon\"></a> <a href=\"/linkout?remoteUrl=https%253a%252f%252fmythistone.com%252f\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://custom-icon-badges.demolab.com/badge/Mythistone-cb3c18?style=for-the-badge&logo=Mythistone&label=M  Meta Analysis&labelColor=#22090e\" alt=\"Mythistone\"></a> <a href=\"https://github.com/Jods-GH/CustomNames_Elvui/releases/latest\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/github/v/release/Jods-GH/CustomNames_Elvui?display_name=tag&style=for-the-badge\" alt=\"Release\"></a></p>\n<p>Unlock a realm of possibilities as you gain full control over the names of NPCs, players, pets, and more. Whether you're seeking to enhance role-playing scenarios, create thematic storylines, or simply add a touch of personalization to your adventures.</p>\n<p>This Addon is a SubSet and requires <a href=\"https://legacy.curseforge.com/wow/addons/libcustomnames\" target=\"_blank\" rel=\"nofollow\">CustomNames</a>&nbsp;in order to work. It adds Tags to use Custom Names from within ElvUI.&nbsp;</p>\n<p>&nbsp;</p>\n<p>Usage:</p>\n<p>To Add CustomNames to your UnitFrame simply navigate to the \"UnitFrames\" tab and use one of the available tags in the \"Name\" Textformat field. Navigate to the \"Available Tags\" tab within ElvUI to see all Available Tags.</p>\n<p>&nbsp;</p>\n<p>CustomNames gives you the ability of mapping character names to Nicknames of your choosing. e.G. SuperSaiyanDK to -&gt; \"Nick\" or Nickspriest-Draenor to -&gt; \"Nick\". Begone are the times you need to remember everyones alt names.</p>"
@@ -130,17 +130,17 @@
   {
     "id": 881888,
     "name": "CustomNames_MRT",
-    "downloadCount": 1804,
+    "downloadCount": 1836,
     "summary": "Adds MRT support for CustomNames.",
-    "latestVersion": "v1.1.5",
-    "dateModified": "2025-12-03T07:44:13.883Z",
-    "installs": 228,
+    "latestVersion": "v1.1.6",
+    "dateModified": "2026-12-02T10:58:23.38Z",
+    "installs": 19,
     "stars": 0,
     "game": 1,
     "categories": [
       "boss-encounters"
     ],
-    "changelog": "<h1>CustomNames_MRT</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_MRT/tree/v1.1.5\" rel=\"nofollow\">v1.1.5</a> (2025-10-15)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_MRT/compare/v1.1.4...v1.1.5\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_MRT/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add auto toc and adjust funding</li>\n</ul>\n",
+    "changelog": "<h1>CustomNames_MRT</h1>\n<h2><a href=\"https://github.com/Jods-GH/CustomNames_MRT/tree/v1.1.6\" rel=\"nofollow\">v1.1.6</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/CustomNames_MRT/compare/v1.1.5...v1.1.6\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/CustomNames_MRT/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n<li>add logo</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>also pull in classic tocs</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [],
     "url": "https://www.curseforge.com/wow/addons/customnames-mrt",
     "description": "<p><a href=\"/linkout?remoteUrl=https%253a%252f%252fdiscord.com%252finvite%252fv3gYmYamGJ\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/badge/Discord-7289da?logo=discord&logoColor=fff&style=for-the-badge\" alt=\"Discord\"></a> <a href=\"https://www.patreon.com/c/Jodsderechte\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/endpoint.svg?url=https://shieldsio-patreon.vercel.app/api?username=Jodsderechte&type=pledges&style=for-the-badge\" alt=\"Patreon\"></a> <a href=\"/linkout?remoteUrl=https%253a%252f%252fmythistone.com%252f\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://custom-icon-badges.demolab.com/badge/Mythistone-cb3c18?style=for-the-badge&logo=Mythistone&label=M  Meta Analysis&labelColor=#22090e\" alt=\"Mythistone\"></a> <a href=\"https://github.com/Jods-GH/CustomNames_MRT/releases/latest\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://img.shields.io/github/v/release/Jods-GH/CustomNames_MRT?display_name=tag&style=for-the-badge\" alt=\"Release\"></a></p>\n<p>Unlock a realm of possibilities as you gain full control over the names of NPCs, players, pets, and more. Whether you're seeking to enhance role-playing scenarios, create thematic storylines, or simply add a touch of personalization to your adventures.</p>\n<p>This Addon is a SubSet and requires <a href=\"https://legacy.curseforge.com/wow/addons/libcustomnames\" target=\"_blank\" rel=\"nofollow\">CustomNames</a>&nbsp;in order to work. It adds support for Custom Names to RaidCooldowns and Note within Method Raid Tools&nbsp;</p>\n<p>&nbsp;</p>\n<p>Usage:</p>\n<p>To Add CustomNames to your MRT you don't need to do anything. Simply download this addon and ur good to go!</p>\n<p>&nbsp;</p>\n<p>CustomNames gives you the ability of mapping character names to Nicknames of your choosing. e.G. SuperSaiyanDK to -&gt; \"Nick\" or Nickspriest-Draenor to -&gt; \"Nick\". Begone are the times you need to remember everyones alt names.</p>"
@@ -148,7 +148,7 @@
   {
     "id": 662863,
     "name": "Dungeon Aura Tools",
-    "downloadCount": 236723,
+    "downloadCount": 236958,
     "summary": "Dynamic Weakauras creation tool for all the Dungeon needs",
     "latestVersion": "v2.4.2",
     "dateModified": "2025-12-03T07:44:07.193Z",
@@ -176,18 +176,18 @@
   {
     "id": 1066197,
     "name": "GroupFinderRio",
-    "downloadCount": 305373,
+    "downloadCount": 310753,
     "summary": "Adds Rio Score display to the GroupFinder frame",
-    "latestVersion": "v1.6.5",
-    "dateModified": "2026-11-27T22:40:13.987Z",
-    "installs": 1865,
+    "latestVersion": "v1.6.6",
+    "dateModified": "2026-12-02T10:58:30.397Z",
+    "installs": 3828,
     "stars": 11,
     "game": 1,
     "categories": [
-      "chat-communication",
-      "miscellaneous"
+      "miscellaneous",
+      "chat-communication"
     ],
-    "changelog": "<h1>GroupFinderRio</h1>\n<h2><a href=\"https://github.com/Jods-GH/GroupFinderRIO/tree/v1.6.5\" rel=\"nofollow\">v1.6.5</a> (2026-11-22)</h2>\n<p><a href=\"https://github.com/Jods-GH/GroupFinderRIO/compare/v1.6.4...v1.6.5\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/GroupFinderRIO/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>make surewe properly check roles if mainscore usage is disabled.</li>\n<li>improve debug naming</li>\n<li>make sure we don't error when applications happen during lockdown</li>\n<li>adjust logo to new design</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
+    "changelog": "<h1>GroupFinderRio</h1>\n<h2><a href=\"https://github.com/Jods-GH/GroupFinderRIO/tree/v1.6.6\" rel=\"nofollow\">v1.6.6</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/GroupFinderRIO/compare/v1.6.5...v1.6.6\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/GroupFinderRIO/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [
       {
         "path": "921645.PNG"
@@ -208,18 +208,18 @@
   {
     "id": 1365171,
     "name": "Better Timeline",
-    "downloadCount": 702973,
+    "downloadCount": 721176,
     "summary": "Provides an improved version of the legendary Timeline across all gameversions.",
-    "latestVersion": "v1.0.2",
-    "dateModified": "2026-11-21T07:07:39.583Z",
-    "installs": 8252,
+    "latestVersion": "v1.0.3",
+    "dateModified": "2026-12-02T10:58:09.56Z",
+    "installs": 16254,
     "stars": 119,
     "game": 1,
     "categories": [
-      "huds",
-      "boss-encounters"
+      "boss-encounters",
+      "huds"
     ],
-    "changelog": "<h1>AbilityTimeline</h1>\n<h2><a href=\"https://github.com/Jods-GH/AbilityTimeline/tree/v1.0.2\" rel=\"nofollow\">v1.0.2</a> (2026-11-18)</h2>\n<p><a href=\"https://github.com/Jods-GH/AbilityTimeline/compare/v1.0.1...v1.0.2\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/AbilityTimeline/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: update encounter and cooldown data (#120)</li>\n<li>remove exact build version from cooldown and encounter data</li>\n<li>make sure we don't accidentally read secret aspects</li>\n<li>add gamepad support to settings</li>\n<li>also swap non transparent logo to png<br>\nsaves another 12mb of storage</li>\n<li>switch logo to use png instead of tga<br>\nthis saves about 14mb of space (lossless conversion ftw)</li>\n<li>make it possible to disable text on icons<br>\ncloses #43</li>\n<li>Make reminers difficulty specific</li>\n<li>make it possible to replay reminder encounters</li>\n</ul>\n",
+    "changelog": "<h1>AbilityTimeline</h1>\n<h2><a href=\"https://github.com/Jods-GH/AbilityTimeline/tree/v1.0.3\" rel=\"nofollow\">v1.0.3</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/AbilityTimeline/compare/v1.0.2...v1.0.3\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/AbilityTimeline/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version (#121)<br>\nCo-authored-by: Jodsderechte <a href=\"mailto:39654549 Jodsderechte@users.noreply.github.com\" rel=\"nofollow\">39654549+Jodsderechte@users.noreply.github.com</a></li>\n<li>make sure it's only possible to request reminders that were shared this session<br>\nalso make sure chat sharing works on versions without an encounter journal</li>\n<li>remove isretail check</li>\n<li>update trailer url</li>\n</ul>\n",
     "screens": [
       {
         "path": "1476729.gif"
@@ -243,18 +243,18 @@
   {
     "id": 1364755,
     "name": "Pet Summoner",
-    "downloadCount": 1711,
+    "downloadCount": 1925,
     "summary": "Pet Summoner automatically summons one of your chosen battle pets whenever none is currently active.",
-    "latestVersion": "v1.16",
-    "dateModified": "2026-11-08T11:30:04.703Z",
-    "installs": 115,
+    "latestVersion": "v1.17",
+    "dateModified": "2026-12-02T10:59:09.827Z",
+    "installs": 138,
     "stars": 2,
     "game": 1,
     "categories": [
       "battle-pets",
       "miscellaneous"
     ],
-    "changelog": "<h1>Pet Summoner</h1>\n<h2><a href=\"https://github.com/Jods-GH/PetSummoner/tree/v1.16\" rel=\"nofollow\">v1.16</a> (2026-11-08)</h2>\n<p><a href=\"https://github.com/Jods-GH/PetSummoner/compare/v1.1.5b...v1.16\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/PetSummoner/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>update logo</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
+    "changelog": "<h1>Pet Summoner</h1>\n<h2><a href=\"https://github.com/Jods-GH/PetSummoner/tree/v1.17\" rel=\"nofollow\">v1.17</a> (2026-12-02)</h2>\n<p><a href=\"https://github.com/Jods-GH/PetSummoner/compare/v1.16...v1.17\" rel=\"nofollow\">Full Changelog</a> <a href=\"https://github.com/Jods-GH/PetSummoner/releases\" rel=\"nofollow\">Previous Releases</a></p>\n<ul>\n<li>chore: Update toc to newest wow interface version</li>\n</ul>\n",
     "screens": [
       {
         "path": "1356620.PNG"
