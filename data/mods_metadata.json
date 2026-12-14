@@ -2,12 +2,12 @@
   {
     "id": 931047,
     "name": "AutoDoors",
-    "downloadCount": 2507901,
+    "downloadCount": 2511032,
     "summary": "Adds the beloved automatic doors that we all got used to in AsE when using S+",
     "latestVersion": "autodoors-windows-68.zip",
     "dateModified": "2026-11-03T09:42:02.16Z",
     "installs": 0,
-    "stars": 6588,
+    "stars": 6589,
     "game": 83374,
     "categories": [
       "structures"
@@ -24,7 +24,7 @@
   {
     "id": 928506,
     "name": "Cheat Death (Homing Pigeon reloaded)",
-    "downloadCount": 84273,
+    "downloadCount": 84363,
     "summary": "This mod can save your precious Dinos from certain Death",
     "latestVersion": "cheat-death-homing-pigeon-reloaded-windows-28.zip",
     "dateModified": "2026-11-05T22:18:26.28Z",
@@ -51,7 +51,7 @@
   {
     "id": 867373,
     "name": "CustomNames",
-    "downloadCount": 5847,
+    "downloadCount": 5897,
     "summary": "A simple lib adding the option for Name Variations to addons",
     "latestVersion": "v1.2.4",
     "dateModified": "2026-12-02T10:57:24.63Z",
@@ -76,7 +76,7 @@
   {
     "id": 1116103,
     "name": "CustomNames_Guild",
-    "downloadCount": 771,
+    "downloadCount": 785,
     "summary": "Adds Guild support for Customnames",
     "latestVersion": "v1.1.1",
     "dateModified": "2026-12-02T10:58:33.043Z",
@@ -94,7 +94,7 @@
   {
     "id": 1073608,
     "name": "CustomNames_Chat",
-    "downloadCount": 1084,
+    "downloadCount": 1103,
     "summary": "Adds Chat support for Customnames",
     "latestVersion": "v1.0.12",
     "dateModified": "2026-12-02T10:59:17.52Z",
@@ -112,7 +112,7 @@
   {
     "id": 876916,
     "name": "CustomNames_ElvUI",
-    "downloadCount": 2885,
+    "downloadCount": 2908,
     "summary": "Adds ElvUI Tags for CustomNames.",
     "latestVersion": "v1.1.11",
     "dateModified": "2026-12-02T10:58:17.237Z",
@@ -130,7 +130,7 @@
   {
     "id": 881888,
     "name": "CustomNames_MRT",
-    "downloadCount": 1836,
+    "downloadCount": 1865,
     "summary": "Adds MRT support for CustomNames.",
     "latestVersion": "v1.1.6",
     "dateModified": "2026-12-02T10:58:23.38Z",
@@ -148,7 +148,7 @@
   {
     "id": 662863,
     "name": "Dungeon Aura Tools",
-    "downloadCount": 236958,
+    "downloadCount": 237086,
     "summary": "Dynamic Weakauras creation tool for all the Dungeon needs",
     "latestVersion": "v2.4.2",
     "dateModified": "2025-12-03T07:44:07.193Z",
@@ -176,7 +176,7 @@
   {
     "id": 1066197,
     "name": "GroupFinderRio",
-    "downloadCount": 310753,
+    "downloadCount": 311618,
     "summary": "Adds Rio Score display to the GroupFinder frame",
     "latestVersion": "v1.6.6",
     "dateModified": "2026-12-02T10:58:30.397Z",
@@ -208,12 +208,12 @@
   {
     "id": 1365171,
     "name": "Better Timeline",
-    "downloadCount": 721176,
+    "downloadCount": 724614,
     "summary": "Provides an improved version of the legendary Timeline across all gameversions.",
     "latestVersion": "v1.0.3",
     "dateModified": "2026-12-02T10:58:09.56Z",
-    "installs": 16254,
-    "stars": 119,
+    "installs": 19013,
+    "stars": 121,
     "game": 1,
     "categories": [
       "boss-encounters",
@@ -243,7 +243,7 @@
   {
     "id": 1364755,
     "name": "Pet Summoner",
-    "downloadCount": 1925,
+    "downloadCount": 1956,
     "summary": "Pet Summoner automatically summons one of your chosen battle pets whenever none is currently active.",
     "latestVersion": "v1.17",
     "dateModified": "2026-12-02T10:59:09.827Z",
